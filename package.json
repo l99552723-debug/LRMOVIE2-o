@@ -1,0 +1,20 @@
+{
+  "name": "cinemahub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "vite build && cp -R scripts assets manifest.json service-worker.js robots.txt sitemap.xml manus-routes.json dist/",
+    "preview": "NODE_ENV=production node server.js",
+    "start": "node server.js"
+  },
+  "devDependencies": {
+    "vite": "6.4.6"
+  },
+  "packageManager": "npm@10.9.9",
+  "dependencies": {
+    "express": "5.3.0",
+    "mysql2": "3.24.6"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "/",
+  "name": "LR MOVIE MINE PRO 2.0",
+  "short_name": "LR Movie Mine",
+  "description": "A mobile-friendly guide to fifteen films, their details and official trailers.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "categories": ["entertainment"],
+  "background_color": "#080a11",
+  "theme_color": "#080a11",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/assets/pwa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
