@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node server.js",
-    "build": "vite build && cp -R scripts assets manifest.json service-worker.js robots.txt sitemap.xml manus-routes.json dist/",
+    "build": "vite build
     "preview": "NODE_ENV=production node server.js",
     "start": "node server.js"
   },
